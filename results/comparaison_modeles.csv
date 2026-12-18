@@ -1,0 +1,4 @@
+Modèle,Accuracy,Précision,Rappel,F1,Faux positifs,Faux négatifs
+Decision Tree,0.8636,0.8243,0.9559,0.8852,9234,2000
+Random Forest,0.8719,0.8188,0.9853,0.8944,9882,668
+XGBoost,0.8726,0.8215,0.9819,0.8946,9670,819
