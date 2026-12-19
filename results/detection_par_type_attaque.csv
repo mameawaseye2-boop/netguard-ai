@@ -1,0 +1,10 @@
+attack_cat,Flux,Detectes,Rappel
+Fuzzers,6062,5361,0.8844
+Analysis,677,644,0.9513
+Shellcode,378,373,0.9868
+Exploits,11132,11068,0.9943
+DoS,4089,4079,0.9976
+Reconnaissance,3496,3492,0.9989
+Generic,18871,18869,0.9999
+Backdoor,583,583,1.0
+Worms,44,44,1.0
